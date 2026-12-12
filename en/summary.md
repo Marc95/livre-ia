@@ -6,7 +6,7 @@ ref: resume
 permalink: /en/summary/
 ---
 
-# AI in Software Development, from the Executive to the Developer
+# AI Works for AI: Equipping the Whole Company, from Production to Leadership
 
 *The book in two pages · Marc Messéant · December 2026*
 

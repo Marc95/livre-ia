@@ -1,6 +1,6 @@
 fr:
-  site_title: "L'IA dans le développement logiciel"
-  site_subtitle: "du directeur au développeur"
+  site_title: "L'IA travaille pour l'IA"
+  site_subtitle: "outiller toute l'entreprise, de la production à la direction"
   home: "Accueil"
   episodes: "Épisodes"
   versions: "Versions du livre"
@@ -17,8 +17,8 @@ fr:
   footer: "Livre écrit en public par Marc Messéant, publié en feuilleton chaque semaine."
   publisher: "Une publication"
 en:
-  site_title: "AI in Software Development"
-  site_subtitle: "from the Executive to the Developer"
+  site_title: "AI Works for AI"
+  site_subtitle: "equipping the whole company, from production to leadership"
   home: "Home"
   episodes: "Episodes"
   versions: "Book versions"

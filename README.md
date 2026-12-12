@@ -1,6 +1,6 @@
 # livre-ia
 
-Site du livre *L'IA dans le développement logiciel, du directeur au développeur* (Marc Messéant), publié avec GitHub Pages sur https://ia.mmconsultants.fr.
+Site du livre *L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction* (Marc Messéant), publié avec GitHub Pages sur https://ia.mmconsultants.fr.
 
 ## Ajouter un épisode
 

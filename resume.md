@@ -6,7 +6,7 @@ ref: resume
 permalink: /resume/
 ---
 
-# L'IA dans le développement logiciel, du directeur au développeur
+# L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction
 
 *Le livre en deux pages · Marc Messéant · décembre 2026*
 

@@ -5,7 +5,7 @@ permalink: /
 description: "Un livre écrit en public sur ce que l'IA change dans le développement logiciel, du développeur à la direction. Un épisode chaque semaine."
 ---
 
-# L'IA dans le développement logiciel, du directeur au développeur
+# L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction
 
 *Un livre de Marc Messéant, écrit en public*
 

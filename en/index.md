@@ -5,7 +5,7 @@ permalink: /en/
 description: "A book written in public about what AI changes in software development, from the developer to senior management. One episode every week."
 ---
 
-# AI in Software Development, from the Executive to the Developer
+# AI Works for AI: Equipping the Whole Company, from Production to Leadership
 
 *A book by Marc Messéant, written in public*
 
