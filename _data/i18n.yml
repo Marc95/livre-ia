@@ -15,6 +15,7 @@ fr:
   all_episodes: "Tous les épisodes"
   download: "Télécharger le PDF"
   footer: "Livre écrit en public par Marc Messéant, publié en feuilleton chaque semaine."
+  publisher: "Une publication"
 en:
   site_title: "AI in Software Development"
   site_subtitle: "from the Executive to the Developer"
@@ -32,3 +33,4 @@ en:
   all_episodes: "All episodes"
   download: "Download the PDF"
   footer: "A book written in public by Marc Messéant, published as a weekly series."
+  publisher: "Published by"

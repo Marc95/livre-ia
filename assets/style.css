@@ -72,3 +72,6 @@ main.wrap { padding: 2.5rem 1.25rem 3rem; }
 @media print {
   .site-header nav, .pager, .site-footer { display: none; }
 }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.6rem 1.5rem; }
+.publisher { display: inline-flex; align-items: center; gap: 0.5rem; }
+.publisher img { height: 22px; width: auto; display: block; }
