@@ -14,7 +14,7 @@ fr:
   next: "Épisode suivant"
   all_episodes: "Tous les épisodes"
   download: "Télécharger le PDF"
-  footer: "Livre écrit en public par Marc Messéant, publié en feuilleton chaque semaine."
+  footer: "Livre écrit en public par Marc Messéant, publié en feuilleton chaque mardi."
   publisher: "Une publication"
 en:
   site_title: "AI Works for AI"
@@ -32,5 +32,5 @@ en:
   next: "Next episode"
   all_episodes: "All episodes"
   download: "Download the PDF"
-  footer: "A book written in public by Marc Messéant, published as a weekly series."
+  footer: "A book written in public by Marc Messéant, published as a series every Tuesday."
   publisher: "Published by"

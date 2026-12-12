@@ -12,7 +12,7 @@ description: "A book written in public about what AI changes in software develop
 {: .lead}
 This book is about what AI changes in an organisation that builds software, from the developer's desk to the decisions made by senior management. It draws on the public studies available and on what I have seen at my clients, from the expert systems of the 1980s to today's agents.
 
-I am writing it in public. Every week, an episode taken from the book is published on LinkedIn and on this site. The book keeps moving forward at the same time: each version is dated, available as a PDF, and comes with a list of what has changed. Comments left under the episodes feed into the next versions.
+I am writing it in public. Every Tuesday, an episode taken from the book is published on LinkedIn and on this site. The book keeps moving forward at the same time: each version is dated, available as a PDF, and comes with a list of what has changed. Comments left under the episodes feed into the next versions.
 
 The book is written in French. The episodes, the two-page summary and the author page are available in English, and the full English translation is in progress.
 
