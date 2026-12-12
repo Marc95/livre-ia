@@ -1,0 +1,40 @@
+---
+title: "Accueil"
+ref: home
+permalink: /
+description: "Un livre écrit en public sur ce que l'IA change dans le développement logiciel, du développeur à la direction. Un épisode chaque semaine."
+---
+
+# L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction
+
+*Un livre de Marc Messéant, écrit en public*
+
+{: .lead}
+Ce livre porte sur ce que l'IA change dans une organisation qui fabrique du logiciel, depuis le poste du développeur jusqu'aux décisions de la direction. Il s'appuie sur les études publiques disponibles et sur ce que j'ai vu chez mes clients, des systèmes experts des années 1980 aux agents d'aujourd'hui.
+
+Je l'écris en public. Chaque semaine, un épisode tiré du livre paraît sur LinkedIn et sur ce site. Le livre continue d'avancer en parallèle : chaque version est datée, téléchargeable en PDF et accompagnée de la liste de ce qui a changé. Les remarques faites sous les épisodes nourrissent les versions suivantes.
+
+<ul class="cards">
+  <li><strong><a href="/resume/">Le livre en deux pages</a></strong><p>Les idées principales, chapitre par chapitre.</p></li>
+  <li><strong><a href="/episodes/">Les épisodes</a></strong><p>Le feuilleton hebdomadaire, du plus récent au plus ancien.</p></li>
+  <li><strong><a href="/versions/">Versions du livre</a></strong><p>Tous les PDF datés et le journal des changements.</p></li>
+  <li><strong><a href="/cv/">L'auteur</a></strong><p>Quarante ans d'IA, des systèmes experts aux agents.</p></li>
+</ul>
+
+## Dernier épisode
+
+{% include episode-list.html limit=1 %}
+
+## Le plan du livre
+
+Après une introduction, le livre compte neuf chapitres. Chacun indique en tête à quels lecteurs il s'adresse d'abord.
+
+1. Améliorer le travail de chacun
+2. Les agents
+3. Mutualiser les connaissances
+4. Sortir du développement
+5. Les risques nés des décisions
+6. Gouvernance et cadre légal
+7. Les équipes et les métiers
+8. Introduire l'IA dans une structure existante
+9. Mesurer et démarrer

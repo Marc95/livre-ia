@@ -1,0 +1,14 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- for v in site.data.versions %}
+<section class="version">
+  <h3>Version {{ v.version }} · {% include date.html date=v.date lang=page.lang %}</h3>
+  <ul>
+    {%- if page.lang == "en" %}{% assign changes = v.changes_en %}{% else %}{% assign changes = v.changes_fr %}{% endif %}
+    {%- for c in changes %}
+    <li>{{ c }}</li>
+    {%- endfor %}
+  </ul>
+  <a class="button" href="{{ v.file }}">{{ t.download }}{% if page.lang == "en" and v.lang == "fr" %} (French){% endif %}</a>
+  <span class="kicker">&nbsp;{{ v.pages }} pages</span>
+</section>
+{%- endfor %}

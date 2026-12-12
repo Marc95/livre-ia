@@ -1,0 +1,20 @@
+title: "L'IA travaille pour l'IA"
+author: "Marc Messéant"
+url: "https://ia.mmconsultants.fr"
+baseurl: ""
+lang: fr
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+collections:
+  episodes:
+    output: true
+defaults:
+  - scope: { path: "" }
+    values: { layout: page, lang: fr }
+  - scope: { path: "en" }
+    values: { lang: en }
+  - scope: { path: "", type: episodes }
+    values: { layout: episode }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

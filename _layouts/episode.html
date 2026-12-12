@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign eps = site.episodes | where: "lang", page.lang | sort: "number" -%}
+<article class="prose">
+  <p class="kicker">{{ t.episode }} {{ page.number }} · {{ t.published }} {% include date.html date=page.date lang=page.lang %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.source %}<p class="meta">{{ t.chapter }} {{ page.source }}</p>{% endif %}
+{{ content }}
+</article>
+<nav class="pager">
+  {%- for e in eps -%}
+    {%- if e.number == page.number -%}
+      {%- assign i = forloop.index0 -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign prev_i = i | minus: 1 -%}
+  {%- assign next_i = i | plus: 1 -%}
+  <span>{% if prev_i >= 0 %}<a href="{{ eps[prev_i].url }}">← {{ t.previous }}</a>{% endif %}</span>
+  <a href="{% if page.lang == 'en' %}/en/episodes/{% else %}/episodes/{% endif %}">{{ t.all_episodes }}</a>
+  <span>{% if eps[next_i] %}<a href="{{ eps[next_i].url }}">{{ t.next }} →</a>{% endif %}</span>
+</nav>
