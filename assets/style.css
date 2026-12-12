@@ -75,3 +75,5 @@ main.wrap { padding: 2.5rem 1.25rem 3rem; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.6rem 1.5rem; }
 .publisher { display: inline-flex; align-items: center; gap: 0.5rem; }
 .publisher img { height: 22px; width: auto; display: block; }
+.comments { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 0.5rem; }
+.comments h2 { font-size: 1.15rem; }

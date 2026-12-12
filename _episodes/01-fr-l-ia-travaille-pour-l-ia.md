@@ -6,6 +6,7 @@ date: 2026-12-12
 title: "L'IA travaille pour l'IA"
 description: "Neuf professionnels du logiciel sur dix se servent de l'IA. Ce qu'ils lui confient, et pourquoi un seul maillon sans IA suffit à engorger toute la chaîne."
 source: "l'introduction du livre (version 0.1)"
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7537501597677842432/"
 permalink: /episodes/01-l-ia-travaille-pour-l-ia/
 ---
 

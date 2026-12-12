@@ -16,6 +16,9 @@ fr:
   download: "Télécharger le PDF"
   footer: "Livre écrit en public par Marc Messéant, publié en feuilleton chaque mardi."
   publisher: "Une publication"
+  comments: "Commentaires"
+  linkedin: "Réagir à cet épisode sur LinkedIn"
+  comments_note: "Vous pouvez aussi commenter ici avec un compte GitHub."
 en:
   site_title: "AI Works for AI"
   site_subtitle: "equipping the whole company, from production to leadership"
@@ -34,3 +37,6 @@ en:
   download: "Download the PDF"
   footer: "A book written in public by Marc Messéant, published as a series every Tuesday."
   publisher: "Published by"
+  comments: "Comments"
+  linkedin: "Discuss this episode on LinkedIn"
+  comments_note: "You can also comment here with a GitHub account."

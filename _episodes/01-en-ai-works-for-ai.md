@@ -6,6 +6,7 @@ date: 2026-12-12
 title: "AI works for AI"
 description: "Nine out of ten software professionals use AI. What they hand over to it, and why a single link without AI is enough to clog the whole chain."
 source: "the introduction of the book (version 0.1)"
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7537501597677842432/"
 permalink: /en/episodes/01-ai-works-for-ai/
 ---
 
