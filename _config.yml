@@ -19,10 +19,3 @@ defaults:
     values: { layout: episode }
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
 
-# Commentaires sous les épisodes (Giscus, GitHub Discussions).
-# Le fil s'affiche dès que category_id est rempli (valeur donnée par https://giscus.app).
-giscus:
-  repo: "Marc95/livre-ia"
-  repo_id: "R_kgDOWQm10g"
-  category: "Commentaires"
-  category_id: ""

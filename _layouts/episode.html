@@ -9,30 +9,10 @@ layout: default
   {% if page.source %}<p class="meta">{{ t.chapter }} {{ page.source }}</p>{% endif %}
 {{ content }}
 </article>
-{%- if page.linkedin or site.giscus.category_id != "" %}
+{%- if page.linkedin %}
 <section class="comments">
   <h2>{{ t.comments }}</h2>
-  {%- if page.linkedin %}
   <p><a class="button" href="{{ page.linkedin }}" rel="noopener">{{ t.linkedin }}</a></p>
-  {%- endif %}
-  {%- if site.giscus.category_id != "" %}
-  <p class="kicker">{{ t.comments_note }}</p>
-  <script src="https://giscus.app/client.js"
-    data-repo="{{ site.giscus.repo }}"
-    data-repo-id="{{ site.giscus.repo_id }}"
-    data-category="{{ site.giscus.category }}"
-    data-category-id="{{ site.giscus.category_id }}"
-    data-mapping="pathname"
-    data-strict="1"
-    data-reactions-enabled="1"
-    data-emit-metadata="0"
-    data-input-position="top"
-    data-theme="light"
-    data-lang="{{ page.lang }}"
-    data-loading="lazy"
-    crossorigin="anonymous"
-    async></script>
-  {%- endif %}
 </section>
 {%- endif %}
 <nav class="pager">

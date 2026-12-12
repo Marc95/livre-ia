@@ -25,6 +25,3 @@ gem install jekyll kramdown-parser-gfm
 jekyll serve
 ```
 
-## Commentaires
-
-Les épisodes affichent un fil Giscus (GitHub Discussions) dès que `giscus.category_id` est rempli dans `_config.yml`. Les nouveaux commentaires arrivent par e-mail GitHub à condition de suivre (« Watch ») le dépôt, au moins pour les discussions.
