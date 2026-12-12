@@ -1,0 +1,51 @@
+---
+layout: page
+title: "Le livre en deux pages"
+lang: fr
+ref: resume
+permalink: /resume/
+---
+
+# L'IA dans le développement logiciel, du directeur au développeur
+
+*Le livre en deux pages · Marc Messéant · décembre 2026*
+
+Ce résumé reprend les idées principales du livre. La version complète, avec les études citées, les exemples et les témoignages, se télécharge en PDF sur la page [Versions du livre](/versions/). Elle paraît aussi chapitre par chapitre dans les [épisodes de la semaine](/episodes/).
+
+## Le point de départ
+
+En 2025, d'après le rapport DORA de Google, neuf professionnels du logiciel sur dix se servaient de l'IA, deux heures par jour en moyenne. La question porte désormais sur ce qu'on lui confie, et sur ce que cela change du développeur jusqu'à la direction.
+
+Le gain réel reste difficile à mesurer. En 2025, METR a observé des développeurs expérimentés qui allaient 19 % moins vite avec l'IA tout en se croyant 20 % plus rapides ; la mise à jour de 2026 trouve un gain de 4 à 18 %. Et seul un quart des utilisateurs fait vraiment confiance à ce que l'IA lui rend.
+
+## Ma thèse : l'IA travaille pour l'IA
+
+Dans une organisation qui a vraiment intégré l'IA, les équipes apportent les idées et la direction fixe le cap, pendant que le travail de production et de vérification passe de machine en machine. J'écris la documentation d'abord pour les assistants IA que les autres salariés interrogeront, et les tests partent d'une spécification lisible par une IA.
+
+Dans une telle chaîne, un seul maillon resté sans IA suffit à tout engorger. Placé en aval, il reçoit plus de code, de versions et de documents qu'il ne peut en relire. Placé en amont, il produit une matière qu'aucune IA ne sait reprendre. La personne n'y est pour rien : c'est son outillage qui manque. L'IA doit donc arriver à tous les maillons, et pas seulement chez les développeurs.
+
+J'y ajoute un garde-fou. Aller plus vite n'est pas un but en soi : je juge le gain sur tout le cycle, de la demande jusqu'à l'exploitation.
+
+## Ce que dit chaque chapitre
+
+**1. Améliorer le travail de chacun.** L'IA excelle sur le code standard et progresse sur le code expert. Sa vraie limite est le code disparate, aux liaisons tentaculaires, dont on ne sait pas donner le contour. Les tests sont l'usage le plus rentable : chez un client, des tests d'API générés entité par entité ont révélé des failles de contrôle de rôle que personne n'aurait trouvées à la main. Encore faut-il les fabriquer à partir de la documentation, car un test tiré du code fige ses bugs. Cette documentation s'écrit pour l'IA et contient aussi les améliorations prévues, les risques et les interdits.
+
+**2. Les agents.** Ils prennent en charge le travail que personne ne faisait : mises à jour de dépendances, migrations, nettoyage. Un protocole qualité ne devient obligatoire qu'une fois inscrit dans les outils. Le niveau de validation humaine peut varier selon le risque de chaque modification, et un assistant IA peut proposer ce niveau. La documentation se régénère à chaque modification et se décline selon le lecteur. Chaque copier-coller fait par un humain signale un maillon pas encore outillé.
+
+**3. Mutualiser les connaissances.** Les consignes partagées dans le dépôt (AGENTS.md, CLAUDE.md) et une mémoire de projet commune aux humains et aux machines font de l'IA un outil d'entreprise. Ce corpus a besoin d'un propriétaire, faute de quoi il se contredit. Il faut aussi protéger la transmission entre seniors et juniors, que l'IA tend à court-circuiter.
+
+**4. Sortir du développement.** Le commerce, le marketing, le support et la direction travaillent à partir de ce que fait le produit. Une documentation juste devient leur matière première : pour mesurer l'impact d'une demande métier, chiffrer avec un second avis, répondre aux appels d'offres ou répondre aux clients sans déranger un développeur.
+
+**5. Les risques nés des décisions.** Pour chaque risque, je cherche la décision qui l'aggrave et celle qui le réduit. Juger un correctif à la vitesse de la tâche peut déclencher une cascade de versions mineures. Mesurer le volume de code fait grossir la dette (+81 % de blocs dupliqués selon GitClear). Le code généré n'est pas sûr par défaut, et mesurer les personnes au volume produit érode leur savoir-faire. Les standards ouverts limitent la dépendance à un fournisseur.
+
+**6. Gouvernance et cadre légal.** La direction décide une fois pour toutes ce qui peut partir chez un fournisseur. Une politique d'usage d'une page suffit, et les assistants IA peuvent la lire eux aussi. Tout agent laisse une trace, dit comment revenir en arrière, reste dans un périmètre et un budget, et peut être arrêté à tout moment.
+
+**7. Les équipes et les métiers.** Le développeur se déplace vers la spécification et la revue. Les juniors qui demandent des explications à l'IA, plutôt que des réponses, gardent leur niveau : c'est ce qu'il faut leur apprendre. L'adoption suppose un droit à l'erreur explicite.
+
+**8. Introduire l'IA dans une structure existante.** Une entreprise installée avance moins vite qu'une start-up parce qu'il faut convaincre. Je commence par les corvées, je m'appuie sur des volontaires et je confie aux experts maison l'écriture des règles pour l'IA. Comme les tableurs autrefois, l'IA fait de chacun un développeur, sans versions ni tests. Interdire serait une erreur ; mieux vaut fournir le cadre qui manque.
+
+**9. Mesurer et démarrer.** Je mesure de bout en bout, de la demande à la mise en production, incidents compris. La feuille de route va de l'usage individuel encadré aux agents de qualité, puis à l'ouverture aux métiers. Un business case honnête parle de capacité et de délai, jamais de postes économisés.
+
+## Pour aller plus loin
+
+Le livre complet développe chacun de ces points avec les chiffres des études publiques et mes expériences, des systèmes experts des années 1990 aux agents d'aujourd'hui. [Télécharger la dernière version du livre](/versions/) · [À propos de l'auteur](/cv/)

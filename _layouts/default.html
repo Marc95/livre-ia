@@ -1,0 +1,50 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign nav = site.data.nav[page.lang] -%}
+{%- if page.lang == "en" %}{% assign other = "fr" %}{% assign other_home = "/" %}{% else %}{% assign other = "en" %}{% assign other_home = "/en/" %}{% endif -%}
+{%- assign other_url = other_home -%}
+{%- if page.ref -%}
+  {%- assign all = site.pages | concat: site.episodes -%}
+  {%- assign match = all | where: "ref", page.ref | where: "lang", other | first -%}
+  {%- if match %}{% assign other_url = match.url %}{% endif -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ t.site_title }}</title>
+  <meta name="description" content="{{ page.description | default: t.footer }}">
+  <meta property="og:title" content="{{ page.title | default: t.site_title }}">
+  <meta property="og:description" content="{{ page.description | default: t.footer }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="{{ other }}" href="{{ site.url }}{{ other_url }}">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ nav[0].url }}"><span class="brand-title">{{ t.site_title }}</span><span class="brand-sub">{{ t.site_subtitle }}</span></a>
+      <nav>
+        {%- for item in nav %}
+        {%- assign active = false -%}
+        {%- if page.url == item.url %}{% assign active = true %}{% endif -%}
+        {%- if page.collection == "episodes" and item.key == "episodes" %}{% assign active = true %}{% endif %}
+        <a href="{{ item.url }}"{% if active %} aria-current="page"{% endif %}>{{ t[item.key] }}</a>
+        {%- endfor %}
+        <a class="lang" href="{{ other_url }}" hreflang="{{ other }}" lang="{{ other }}">{{ t.switch_label }}</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+{%- if page.lang == "fr" %}
+{{ content | replace: " :", "&nbsp;:" | replace: " ;", "&nbsp;;" | replace: " %", "&nbsp;%" | replace: "« ", "«&nbsp;" | replace: " »", "&nbsp;»" | replace: " ?", "&nbsp;?" }}
+{%- else %}
+{{ content }}
+{%- endif %}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">{{ t.footer }}</div>
+  </footer>
+</body>
+</html>

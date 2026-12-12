@@ -1,0 +1,11 @@
+# Versions du livre, la plus récente en premier.
+# Pour ajouter une version : déposer le PDF dans /pdf/ et ajouter une entrée en tête de liste.
+- version: "0.1"
+  date: 2026-12-12
+  file: /pdf/IA-developpement-logiciel-v0.1.pdf
+  pages: 30
+  lang: fr
+  changes_fr:
+    - "Première version publiée : remerciements, introduction et les neuf chapitres."
+  changes_en:
+    - "First published version: acknowledgements, introduction and the nine chapters (in French)."

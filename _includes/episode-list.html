@@ -1,0 +1,12 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign eps = site.episodes | where: "lang", page.lang | sort: "number" | reverse -%}
+{%- if include.limit %}{% assign eps = eps | slice: 0, include.limit %}{% endif -%}
+<ul class="episodes">
+{%- for e in eps %}
+  <li>
+    <p class="kicker">{{ t.episode }} {{ e.number }} · {% include date.html date=e.date lang=page.lang %}</p>
+    <a href="{{ e.url }}">{{ e.title }}</a>
+    {% if e.description %}<p>{{ e.description }}</p>{% endif %}
+  </li>
+{%- endfor %}
+</ul>

@@ -1,0 +1,12 @@
+fr:
+  - { key: home, url: "/" }
+  - { key: episodes, url: "/episodes/" }
+  - { key: versions, url: "/versions/" }
+  - { key: summary, url: "/resume/" }
+  - { key: cv, url: "/cv/" }
+en:
+  - { key: home, url: "/en/" }
+  - { key: episodes, url: "/en/episodes/" }
+  - { key: versions, url: "/en/versions/" }
+  - { key: summary, url: "/en/summary/" }
+  - { key: cv, url: "/en/cv/" }

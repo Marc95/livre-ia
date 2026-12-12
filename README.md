@@ -1,1 +1,25 @@
 # livre-ia
+
+Site du livre *L'IA dans le développement logiciel, du directeur au développeur* (Marc Messéant), publié avec GitHub Pages sur https://ia.mmconsultants.fr.
+
+## Ajouter un épisode
+
+Créer deux fichiers dans `_episodes/`, un par langue, sur le modèle de `01-fr-...md` et `01-en-...md` :
+
+- `number` : numéro de l'épisode, identique dans les deux langues
+- `ref` : identifiant commun aux deux langues (`ep02`, `ep03`...), qui relie les versions FR et EN
+- `date`, `title`, `description`, `source`, `permalink` (`/episodes/...` en français, `/en/episodes/...` en anglais)
+
+## Ajouter une version du PDF
+
+1. Déposer le PDF dans `pdf/` (par exemple `IA-developpement-logiciel-v0.2.pdf`).
+2. Ajouter une entrée en tête de `_data/versions.yml`, avec la date et la liste des changements en français et en anglais.
+
+Les anciennes versions restent en ligne.
+
+## Aperçu local
+
+```
+gem install jekyll kramdown-parser-gfm
+jekyll serve
+```

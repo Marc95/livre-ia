@@ -1,0 +1,51 @@
+---
+layout: page
+title: "The book in two pages"
+lang: en
+ref: resume
+permalink: /en/summary/
+---
+
+# AI in Software Development, from the Executive to the Developer
+
+*The book in two pages · Marc Messéant · December 2026*
+
+This summary covers the main ideas of the book. The full version, with the studies it cites, the examples and the first-hand accounts, can be downloaded as a PDF from the [Book versions](/en/versions/) page. It is also published chapter by chapter in the [weekly episodes](/en/episodes/).
+
+## Where we stand
+
+In 2025, according to Google's DORA report, nine out of ten software professionals were already using AI, for two hours a day on average. The question now is what we hand over to it, and what that changes from the developer all the way up to senior management.
+
+The real gain remains hard to measure. In 2025, METR observed experienced developers who were 19% slower with AI while believing they were 20% faster; the 2026 follow-up found a gain of 4 to 18%. And only a quarter of users truly trust what AI gives them back.
+
+## My thesis: AI works for AI
+
+In an organisation that has really taken AI on board, teams bring the ideas and management sets the course, while production and verification work moves from machine to machine. I write documentation first for the AI assistants that other employees will query, and tests start from a specification that an AI can read.
+
+In such a chain, a single link left without AI is enough to clog everything. Downstream, that person receives more code, releases and documents than they can review. Upstream, they produce material that no AI can pick up. The person is not to blame: what is missing is their tooling. AI must therefore reach every link in the chain, and not only the developers.
+
+I add one safeguard. Going faster is not a goal in itself: I judge the gain over the whole cycle, from the request to operations.
+
+## What each chapter says
+
+**1. Improving everyone's work.** AI excels at standard code and is getting better at expert code. Its real limit is disparate code with sprawling connections whose boundaries nobody can describe. Testing is the most profitable use: at one client, API tests generated entity by entity revealed role-control flaws that nobody would have found by hand. These tests must still be built from the documentation, because a test derived from the code freezes its bugs. That documentation is written for AI and also records planned improvements, known risks and what is forbidden.
+
+**2. Agents.** They take on the work nobody used to do: dependency updates, migrations, clean-up. A quality protocol only becomes mandatory once it is built into the tools. The level of human review can vary with the risk of each change, and an AI assistant can propose that level. Documentation is regenerated with every change and adapted to each reader. Every copy-and-paste done by a human points to a link that is not yet equipped.
+
+**3. Pooling knowledge.** Instructions shared in the repository (AGENTS.md, CLAUDE.md) and a project memory common to humans and machines turn AI into a company tool. This body of rules needs an owner, otherwise it starts to contradict itself. The transfer of knowledge between seniors and juniors, which AI tends to bypass, must also be protected.
+
+**4. Beyond development.** Sales, marketing, support and management all work from what the product does. Accurate documentation becomes their raw material: to assess the impact of a business request, to get a second opinion on estimates, to answer calls for tender, or to answer customers without interrupting a developer.
+
+**5. Risks born of decisions.** For each risk, I look for the decision that makes it worse and the one that reduces it. Judging a fix by the speed of the task can trigger a cascade of minor releases. Measuring the volume of code grows technical debt (81% more duplicated blocks according to GitClear). Generated code is not secure by default, and measuring people by output erodes their skills. Open standards limit dependence on a single vendor.
+
+**6. Governance and legal framework.** Management decides once and for all what may be sent to a vendor. A one-page usage policy is enough, and AI assistants can read it too. Every agent leaves a trace, says how to roll back, stays within a scope and a budget, and can be stopped at any time.
+
+**7. Teams and roles.** Developers move towards specification and review. Juniors who ask AI for explanations, rather than answers, keep their level of understanding, and that is what they should be taught. Adoption requires an explicit right to make mistakes.
+
+**8. Bringing AI into an established organisation.** An established company moves more slowly than a start-up because people have to be convinced. I start with the chores, rely on volunteers, and ask in-house experts to write the rules for AI. As spreadsheets once did, AI turns everyone into a developer, without versioning or tests. Banning it would be a mistake; it is better to provide the framework that is missing.
+
+**9. Measuring and getting started.** I measure end to end, from request to production, incidents included. The roadmap goes from supervised individual use to quality agents, then to opening up to other business functions. An honest business case talks about capacity and lead time, never about jobs saved.
+
+## Going further
+
+The full book develops each of these points with figures from public studies and my own experience, from the expert systems of the 1990s to today's agents. The English translation of the full book is in progress; the French version is available now. [Download the latest version](/en/versions/) · [About the author](/en/cv/)
