@@ -1,5 +1,20 @@
 # Versions du livre, la plus récente en premier.
 # Pour ajouter une version : déposer le PDF dans /pdf/ et ajouter une entrée en tête de liste.
+- version: "0.2"
+  date: 2026-12-16
+  file: /pdf/IA-developpement-logiciel-v0.2.pdf
+  pages: 37
+  lang: fr
+  changes_fr:
+    - "Les termes techniques sont expliqués en notes de bas de page, reprises dans chaque chapitre, avec un lien de retour au texte."
+    - "Les exemples et témoignages sont mis à part, en italique, entre deux lignes."
+    - "Nouveaux exemples et témoignages relus : tests d'API générés par entité, triggers, chiffrage des demandes par la direction produit."
+    - "Notes regroupées à la fin de chaque chapitre."
+  changes_en:
+    - "Technical terms are explained in footnotes, repeated in each chapter, with a link back to the text."
+    - "Examples and first-hand accounts are set apart in italics between two rules."
+    - "New and revised examples: API tests generated per entity, triggers, product management costing its requests."
+    - "Notes gathered at the end of each chapter."
 - version: "0.1"
   date: 2026-12-12
   file: /pdf/IA-developpement-logiciel-v0.1.pdf
