@@ -5,16 +5,20 @@
   file: /pdf/IA-developpement-logiciel-v0.3.pdf
   pages: 46
   lang: fr
+  file_en: /pdf/AI-works-for-AI-v0.3-en.pdf
+  pages_en: 45
   changes_fr:
     - "Nouvelle annexe A, « De l'idée au code » : un cas imaginaire suivi de service en service, avec les documents que l'IA écrit pour l'IA, en police à chasse fixe."
     - "Les chapitres renvoient à l'annexe A là où elle illustre leur propos."
     - "Les documents rédigés pour des humains par les commerciaux et le marketing sont présentés comme tirés de la documentation pour l'IA."
     - "Vocabulaire harmonisé : on écrit toujours « agent IA »."
+    - "Première traduction anglaise complète du livre."
   changes_en:
     - "New appendix A, \"From idea to code\": an imaginary case followed department by department, with the documents AI writes for AI, set in a monospace font."
     - "Chapters point to appendix A where it illustrates them."
     - "Documents that sales and marketing write for people are now shown as derived from the documentation written for AI."
     - "Consistent wording: always \"AI agent\"."
+    - "First full English translation of the book."
 - version: "0.2"
   date: 2026-12-16
   file: /pdf/IA-developpement-logiciel-v0.2.pdf

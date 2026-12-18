@@ -14,7 +14,7 @@ This book is about what AI changes in an organisation that builds software, from
 
 I am writing it in public. Every Tuesday, an episode taken from the book is published on LinkedIn and on this site. The book keeps moving forward at the same time: each version is dated, available as a PDF, and comes with a list of what has changed. Comments left under the episodes feed into the next versions.
 
-The book is written in French. The episodes, the two-page summary and the author page are available in English, and the full English translation is in progress.
+The book is written in French. From version 0.3, every version of the full book is also available in English, along with the episodes, the two-page summary and the author page.
 
 <ul class="cards">
   <li><strong><a href="/en/summary/">The book in two pages</a></strong><p>The main ideas, chapter by chapter.</p></li>

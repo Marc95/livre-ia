@@ -8,7 +8,12 @@
     <li>{{ c }}</li>
     {%- endfor %}
   </ul>
+  {%- if page.lang == "en" and v.file_en %}
+  <a class="button" href="{{ v.file_en }}">{{ t.download }}</a>
+  <span class="kicker">&nbsp;{{ v.pages_en }} pages · <a href="{{ v.file }}">French original</a></span>
+  {%- else %}
   <a class="button" href="{{ v.file }}">{{ t.download }}{% if page.lang == "en" and v.lang == "fr" %} (French){% endif %}</a>
-  <span class="kicker">&nbsp;{{ v.pages }} pages</span>
+  <span class="kicker">&nbsp;{{ v.pages }} pages{% if v.file_en %} · <a href="{{ v.file_en }}">version anglaise</a>{% endif %}</span>
+  {%- endif %}
 </section>
 {%- endfor %}

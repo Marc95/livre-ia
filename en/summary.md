@@ -48,4 +48,4 @@ I add one safeguard. Going faster is not a goal in itself: I judge the gain over
 
 ## Going further
 
-The full book develops each of these points with figures from public studies and my own experience, from the expert systems of the 1990s to today's agents. The English translation of the full book is in progress; the French version is available now. [Download the latest version](/en/versions/) · [About the author](/en/cv/)
+The full book develops each of these points with figures from public studies and my own experience, from the expert systems of the 1990s to today's agents. The full book is available in English and in French. [Download the latest version](/en/versions/) · [About the author](/en/cv/)

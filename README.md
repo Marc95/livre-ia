@@ -13,7 +13,7 @@ Créer deux fichiers dans `_episodes/`, un par langue, sur le modèle de `01-fr-
 ## Ajouter une version du PDF
 
 1. Déposer le PDF dans `pdf/` (par exemple `IA-developpement-logiciel-v0.2.pdf`).
-2. Ajouter une entrée en tête de `_data/versions.yml`, avec la date et la liste des changements en français et en anglais.
+2. Ajouter une entrée en tête de `_data/versions.yml`, avec la date et la liste des changements en français et en anglais. Déposer aussi le PDF anglais (`pdf/AI-works-for-AI-v<version>-en.pdf`) et le décrire avec `file_en` et `pages_en` : chaque version du livre a sa traduction anglaise.
 
 Les anciennes versions restent en ligne.
 
