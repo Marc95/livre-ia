@@ -5,7 +5,7 @@ lang: fr
 date: 2026-12-22
 title: "Le travail rébarbatif va à la machine"
 description: "Écrire du code, le tester, le documenter : où le gain de l'IA est réel, où il ne l'est pas, et pourquoi la documentation doit s'écrire d'abord pour l'IA."
-source: "« Améliorer le travail de chacun », chapitre 1 du livre (version 0.2)"
+source: "« Améliorer le travail de chacun », chapitre 1 du livre (version 0.3)"
 permalink: /episodes/02-le-travail-rebarbatif-va-a-la-machine/
 ---
 
@@ -71,13 +71,15 @@ La réponse consiste à tester à partir de la documentation plutôt que du code
 
 ## Documenter : écrire d'abord pour l'IA
 
-Documenter l'existant, résumer des modules, décrire des API : c'est l'usage le moins contesté de l'IA. Sa limite est connue, c'est la fraîcheur. Une documentation générée une fois se périme comme une documentation écrite à la main, ce qui conduit naturellement aux agents[^agent] rédacteurs du chapitre 2.
+Documenter l'existant, résumer des modules, décrire des API : c'est l'usage le moins contesté de l'IA. Sa limite est connue, c'est la fraîcheur. Une documentation générée une fois se périme comme une documentation écrite à la main, ce qui conduit naturellement aux agents IA[^agent] rédacteurs du chapitre 2.
 
 Pour qui écrit-on ? Je pense qu'il faut écrire d'abord pour l'IA. Ses vrais lecteurs seront les assistants IA qu'utiliseront les autres salariés, au support, au commerce, au marketing, à la direction. Ce ne seront pas des humains qui la liront de la première à la dernière page. Elle doit donc être complète, structurée, explicite sur les règles métier[^metier] et les cas limites[^limites], plutôt qu'agréable à lire.
 
 Cette documentation ne doit pas décrire seulement le fonctionnement. Elle doit aussi contenir les améliorations envisagées, les risques connus, qu'il s'agisse de dette technique ou d'exploitation, et les interdits. Un assistant IA qui lit une telle documentation peut mesurer l'ensemble. Il peut alors expliquer à un humain pourquoi il s'oppose à une demande, ou pourquoi il propose une idée à laquelle personne n'avait pensé.
 
 C'est le premier cas concret du principe annoncé dans le premier épisode : l'IA travaille pour l'IA. Une documentation qu'un assistant IA ne peut pas exploiter est un maillon laissé sans IA, et ce maillon deviendra le goulot du support, du commerce ou de la direction.
+
+L'annexe A du [livre complet](/versions/) montre à quoi ressemblent ces documents écrits pour l'IA, de la note d'opportunité jusqu'à la spécification, avec leurs sources, leurs interdits et leurs numéros.
 
 ---
 
@@ -101,6 +103,6 @@ C'est le premier cas concret du principe annoncé dans le premier épisode : l'I
 [^spec]: Spécification : description écrite de ce que le logiciel doit faire, établie avant de le réaliser.
 [^tdsd]: Test driven solution design : conception de la solution guidée par les tests, écrits dès la conception.
 [^maquette]: Maquette : première version simplifiée d'un système, qui ne fait pas tout mais qu'on peut déjà faire fonctionner, pour vérifier qu'on va dans la bonne direction et en discuter avec les futurs utilisateurs.
-[^agent]: Agent : programme d'IA qui enchaîne seul plusieurs actions (lire, modifier, vérifier, recommencer) pour atteindre un objectif, au lieu de répondre à une seule question.
+[^agent]: Agent IA : programme d'IA qui enchaîne seul plusieurs actions (lire, modifier, vérifier, recommencer) pour atteindre un objectif, au lieu de répondre à une seule question.
 [^metier]: Règles métier : règles propres à l'activité de l'entreprise (calcul d'un tarif, conditions d'un droit, etc.).
 [^limites]: Cas limites : situations rares ou extrêmes, que l'on oublie facilement et où les erreurs se cachent.

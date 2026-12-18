@@ -5,7 +5,7 @@ lang: en
 date: 2026-12-22
 title: "The tedious work goes to the machine"
 description: "Writing code, testing it, documenting it: where the gain from AI is real, where it is not, and why documentation should be written for AI first."
-source: "\"Improving everyone's work\", chapter 1 of the book (version 0.2)"
+source: "\"Improving everyone's work\", chapter 1 of the book (version 0.3)"
 permalink: /en/episodes/02-the-tedious-work-goes-to-the-machine/
 ---
 
@@ -71,13 +71,15 @@ The answer is to test from the documentation rather than from the code. An AI as
 
 ## Documenting: writing for AI first
 
-Documenting existing systems, summarising modules, describing APIs: this is the least contested use of AI. Its limit is well known: freshness. Documentation generated once goes stale just like documentation written by hand, which leads naturally to the writer agents[^agent] of chapter 2.
+Documenting existing systems, summarising modules, describing APIs: this is the least contested use of AI. Its limit is well known: freshness. Documentation generated once goes stale just like documentation written by hand, which leads naturally to the writer AI agents[^agent] of chapter 2.
 
 Who are we writing for? I believe we should write for AI first. Its real readers will be the AI assistants used by other employees, in support, sales, marketing and management. It will not be humans reading it from the first page to the last. So it must be complete, structured, explicit about business rules[^rules] and edge cases[^edge], rather than pleasant to read.
 
 This documentation must not describe only how things work. It must also contain the improvements under consideration, the known risks, whether technical debt or operations, and what is forbidden. An AI assistant that reads such documentation can weigh the whole. It can then explain to a human why it objects to a request, or why it proposes an idea nobody had thought of.
 
 This is the first concrete case of the principle set out in the first episode: AI works for AI. Documentation that an AI assistant cannot use is a link left without AI, and that link will become the bottleneck for support, sales or management.
+
+Appendix A of the [full book](/en/versions/) shows what these documents written for AI look like, from the opportunity note down to the specification, with their sources, their prohibitions and their numbers.
 
 ---
 
@@ -101,6 +103,6 @@ This is the first concrete case of the principle set out in the first episode: A
 [^spec]: Specification: a written description of what the software must do, drawn up before building it.
 [^tdsd]: Test driven solution design: designing the solution guided by tests written at design time.
 [^mockup]: Mock-up: a first, simplified version of a system, which does not do everything but can already run, to check that you are heading in the right direction and to discuss it with future users.
-[^agent]: Agent: an AI program that chains several actions on its own (read, change, check, start again) to reach a goal, instead of answering a single question.
+[^agent]: AI agent: an AI program that chains several actions on its own (read, change, check, start again) to reach a goal, instead of answering a single question.
 [^rules]: Business rules: rules specific to the company's activity (how a price is calculated, the conditions for an entitlement, etc.).
 [^edge]: Edge cases: rare or extreme situations, easily forgotten, where errors hide.
