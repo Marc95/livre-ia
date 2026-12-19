@@ -24,6 +24,8 @@ In an organisation that has really taken AI on board, teams bring the ideas and 
 
 In such a chain, a single link left without AI is enough to clog everything. Downstream, that person receives more code, releases and documents than they can review. Upstream, they produce material that no AI can pick up. The person is not to blame: what is missing is their tooling. AI must therefore reach every link in the chain, and not only the developers.
 
+The title, AI True North, comes from sailing. True north, geographic north, is not the magnetic north shown by the compass: navigators correct the difference to know where they really are. At sea, the shortest route is not always the best one; depending on the wind and the currents, you tack. Here, AI plays the part of true north: everyone positions themselves in relation to it, without everyone heading towards it. Leadership chooses the route, and the most direct one, handing everything to AI as fast as possible, is not necessarily the one that best reaches the goal.
+
 The subtitle, “from production to leadership”, also describes a progression. Production is the easiest part to equip today: it works on concrete, measurable things, and AI plugs into the many tools it already has. Leadership teams deal with scattered information, trade-offs and decisions that are rarely written down; before equipping them, what is implicit has to be made explicit. So I start where AI already has a grip, and work up towards those who set the course.
 
 I add one safeguard. Going faster is not a goal in itself: I judge the gain over the whole cycle, from the request to operations.

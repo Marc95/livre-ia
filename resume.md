@@ -24,6 +24,8 @@ Dans une organisation qui a vraiment intégré l'IA, les équipes apportent les 
 
 Dans une telle chaîne, un seul maillon resté sans IA suffit à tout engorger. Placé en aval, il reçoit plus de code, de versions et de documents qu'il ne peut en relire. Placé en amont, il produit une matière qu'aucune IA ne sait reprendre. La personne n'y est pour rien : c'est son outillage qui manque. L'IA doit donc arriver à tous les maillons, et pas seulement chez les développeurs.
 
+Le titre, AI True North, vient de la voile. Le Nord vrai, le nord géographique, n'est pas le nord magnétique qu'indique le compas : le navigateur corrige l'écart pour savoir où il se trouve vraiment. En mer, la route la plus courte n'est pas toujours la meilleure ; selon le vent et les courants, on tire des bords. Ici, l'IA joue le rôle du Nord vrai : chacun se situe par rapport à elle, sans que tout le monde aille vers elle. La direction choisit la route, et la plus directe, tout confier à l'IA au plus vite, n'est pas forcément celle qui mène le mieux au but.
+
 Le sous-titre, « de la production à la direction », indique aussi une progression. La production est aujourd'hui la plus facile à outiller : elle travaille sur du concret, qu'on mesure, et l'IA s'y branche sur des outils déjà nombreux. Les directions manipulent des informations dispersées, des arbitrages et des décisions rarement écrites ; avant de les outiller, il faut rendre explicite ce qui ne l'est pas. Je commence donc là où l'IA a déjà prise, et je remonte vers ceux qui fixent le cap.
 
 J'y ajoute un garde-fou. Aller plus vite n'est pas un but en soi : je juge le gain sur tout le cycle, de la demande jusqu'à l'exploitation.
