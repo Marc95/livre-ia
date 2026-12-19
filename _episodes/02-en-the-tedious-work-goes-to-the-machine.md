@@ -5,7 +5,7 @@ lang: en
 date: 2026-12-22
 title: "The tedious work goes to the machine"
 description: "Writing code, testing it, documenting it: where the gain from AI is real, where it is not, and why documentation should be written for AI first."
-source: "\"Improving everyone's work\", chapter 1 of the method (version 0.3)"
+source: "\"Improving everyone's work\", chapter 1 of the description of the method (version 0.3)"
 permalink: /en/episodes/02-the-tedious-work-goes-to-the-machine/
 ---
 
@@ -79,11 +79,11 @@ This documentation must not describe only how things work. It must also contain 
 
 This is the first concrete case of the principle set out in the first episode: AI works for AI. Documentation that an AI assistant cannot use is a link left without AI, and that link will become the bottleneck for support, sales or management.
 
-Appendix A of the [full method](/en/versions/) shows what these documents written for AI look like, from the opportunity note down to the specification, with their sources, their prohibitions and their numbers.
+Appendix A of the [full description of the method](/en/versions/) shows what these documents written for AI look like, from the opportunity note down to the specification, with their sources, their prohibitions and their numbers.
 
 ---
 
-*The full method can be downloaded, in French and in English, from the [Method versions](/en/versions/) page. Its main ideas fit in [two pages](/en/summary/).*
+*The full description of the method can be downloaded, in French and in English, from the [Versions of the description of the method](/en/versions/) page. Its main ideas fit in [two pages](/en/summary/).*
 
 [^batch]: Batch: automatic processing that runs in one go over a set of data, launched at a fixed time or by hand.
 [^calls]: Tracing calls: following which part of the program calls another, to understand how it fits together.
