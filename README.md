@@ -30,4 +30,4 @@ La fiche (`_includes/subscribe.html`, pages `/abonnement/` et `/en/subscribe/`) 
 
 - La toute première inscription déclenche un email d'activation de FormSubmit vers cette adresse : il faut cliquer sur le lien pour que les inscriptions suivantes arrivent.
 - Après l'activation, FormSubmit fournit un alias aléatoire : le mettre à la place de l'adresse dans `subscribe_email`, pour qu'elle n'apparaisse plus dans le code des pages.
-- À chaque nouvelle version de la méthode, prévenir les abonnés par email (en copie cachée), avec le journal des changements et le lien vers `/versions/`.
+- À chaque nouvelle version de la description de la méthode, prévenir les abonnés par email (en copie cachée), avec le journal des changements et le lien vers `/versions/`.
