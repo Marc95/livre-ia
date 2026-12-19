@@ -10,7 +10,7 @@ permalink: /en/summary/
 
 *The method in two pages · Marc Messéant · December 2026*
 
-This summary covers the main ideas of the method. The full version, with the studies it cites, the examples and the first-hand accounts, can be downloaded as a PDF from the [Method versions](/en/versions/) page. It is also published chapter by chapter in the [weekly episodes](/en/episodes/).
+This summary covers the main ideas of the method. The full version, with the studies it cites, the examples and the first-hand accounts, can be downloaded as a PDF from the [Versions of the description of the method](/en/versions/) page. It is also published chapter by chapter in the [weekly episodes](/en/episodes/).
 
 ## Where we stand
 
@@ -50,4 +50,4 @@ I add one safeguard. Going faster is not a goal in itself: I judge the gain over
 
 ## Going further
 
-The full method develops each of these points with figures from public studies and my own experience, from the expert systems of the 1990s to today's AI agents. The full method is available in English and in French. [Download the latest version](/en/versions/) · [About the author](/en/cv/)
+The full description of the method develops each of these points with figures from public studies and my own experience, from the expert systems of the 1990s to today's AI agents. It is available in English and in French. [Download the latest version](/en/versions/) · [About the author](/en/cv/)

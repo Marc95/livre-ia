@@ -5,7 +5,7 @@ lang: en
 date: 2026-12-12
 title: "AI works for AI"
 description: "Nine out of ten software professionals use AI. What they hand over to it, and why a single link without AI is enough to clog the whole chain."
-source: "the introduction of the method (version 0.1)"
+source: "the introduction of the description of the method (version 0.1)"
 permalink: /en/episodes/01-ai-works-for-ai/
 ---
 
@@ -15,7 +15,7 @@ Those who use it remain divided, though. More than 80% of the users surveyed by 
 
 Measuring the real gain is harder than it looks. In 2025, the research organisation METR observed experienced developers working on their own code: with AI, they were 19% slower, while being convinced they had gained 20%. The 2026 follow-up, run with more recent tools, found a gain of 4 to 18% this time. But some developers now refuse to do certain tasks without AI, which makes the comparison shaky.
 
-## The thesis of this method
+## The thesis of the method
 
 DORA sums up the situation with a phrase I am happy to borrow: AI is "a mirror and a multiplier". A team that tests seriously and reviews its code goes faster with it. Where those habits are missing, it makes debt and risk grow, and faster than before.
 
@@ -39,7 +39,7 @@ I also hold to one safeguard: going faster is not a goal in itself. Handing a ta
 
 I have seen this film before, with the first HTML applications. We had to ship fast, so we shipped, with no serious analysis, few tests and almost no support for users. Afterwards, we spent our time chasing change requests that touched every level.
 
-## How to read this method
+## How to read this description of the method
 
 I write for three kinds of readers, and each chapter states at the start who it is mainly for.
 
@@ -47,8 +47,8 @@ I write for three kinds of readers, and each chapter states at the start who it 
 - **Team or product leads** should read chapters 2, 3, 4, 7 and 8 first, on agents, pooling knowledge, opening up to other business functions, how teams evolve and bringing AI into an established organisation.
 - **Executives** can go straight to chapters 5, 6, 8 and 9: the risks born of their decisions, governance, leading change in an established company, and how to measure and get started.
 
-If these three readers nonetheless find everything in a single method, that is deliberate. Each of them should feel part of one structure, know where they stand in it and understand how the others work. Developers gain from understanding management's decisions, and executives from knowing what those decisions change in their teams' work.
+If these three readers nonetheless find everything in a single description of the method, that is deliberate. Each of them should feel part of one structure, know where they stand in it and understand how the others work. Developers gain from understanding management's decisions, and executives from knowing what those decisions change in their teams' work.
 
 ---
 
-*The full method can be downloaded, in French and in English, from the [Method versions](/en/versions/) page. Its main ideas fit in [two pages](/en/summary/).*
+*The full description of the method can be downloaded, in French and in English, from the [Versions of the description of the method](/en/versions/) page. Its main ideas fit in [two pages](/en/summary/).*
