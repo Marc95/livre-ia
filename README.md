@@ -26,8 +26,7 @@ jekyll serve
 
 ## Fiche d'abonnement
 
-La fiche (`_includes/subscribe.html`, pages `/abonnement/` et `/en/subscribe/`) passe par [FormSubmit](https://formsubmit.co), qui envoie chaque inscription par email à l'adresse `subscribe_email` de `_config.yml`.
+La fiche (`_includes/subscribe.html`, pages `/abonnement/` et `/en/subscribe/`) passe par [FormSubmit](https://formsubmit.co), qui envoie chaque inscription par email. `subscribe_email` dans `_config.yml` contient l'alias FormSubmit de l'adresse de réception (formulaire activé le 19 décembre 2026), pour que celle-ci n'apparaisse pas dans les pages.
 
-- La toute première inscription déclenche un email d'activation de FormSubmit vers cette adresse : il faut cliquer sur le lien pour que les inscriptions suivantes arrivent.
-- Après l'activation, FormSubmit fournit un alias aléatoire : le mettre à la place de l'adresse dans `subscribe_email`, pour qu'elle n'apparaisse plus dans le code des pages.
+- Les emails de FormSubmit peuvent arriver dans les indésirables.
 - À chaque nouvelle version de la description de la méthode, prévenir les abonnés par email (en copie cachée), avec le journal des changements et le lien vers `/versions/`.
