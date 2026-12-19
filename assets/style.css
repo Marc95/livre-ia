@@ -76,6 +76,14 @@ main.wrap { padding: 2.5rem 1.25rem 3rem; }
 .publisher { display: inline-flex; align-items: center; gap: 0.5rem; }
 .publisher img { height: 22px; width: auto; display: block; }
 
+.prose hr { border: 0; border-top: 1px solid var(--line); margin: 1.6rem 0; }
+.prose sup { line-height: 0; }
+.prose a.footnote { text-decoration: none; font-size: 0.75em; padding: 0 0.1em; }
+.prose .footnotes { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; font-size: 0.85rem; color: var(--muted); }
+.prose .footnotes ol { padding-left: 1.4rem; }
+.prose .footnotes li { margin-bottom: 0.4rem; }
+.prose .footnotes p { margin: 0; }
+.prose a.reversefootnote { text-decoration: none; margin-left: 0.3rem; }
 .subscribe { border: 1px solid var(--line); border-radius: 6px; background: var(--soft); padding: 1rem 1.2rem; margin: 2rem 0 1rem; }
 .subscribe h2 { margin-top: 0; }
 .subscribe .fields { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 0.8rem 0 1rem; }
