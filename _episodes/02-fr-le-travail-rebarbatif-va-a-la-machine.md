@@ -5,7 +5,7 @@ lang: fr
 date: 2026-12-22
 title: "Le travail rébarbatif va à la machine"
 description: "Écrire du code, le tester, le documenter : où le gain de l'IA est réel, où il ne l'est pas, et pourquoi la documentation doit s'écrire d'abord pour l'IA."
-source: "« Améliorer le travail de chacun », chapitre 1 du livre (version 0.3)"
+source: "« Améliorer le travail de chacun », chapitre 1 de la méthode (version 0.3)"
 permalink: /episodes/02-le-travail-rebarbatif-va-a-la-machine/
 ---
 
@@ -79,11 +79,11 @@ Cette documentation ne doit pas décrire seulement le fonctionnement. Elle doit 
 
 C'est le premier cas concret du principe annoncé dans le premier épisode : l'IA travaille pour l'IA. Une documentation qu'un assistant IA ne peut pas exploiter est un maillon laissé sans IA, et ce maillon deviendra le goulot du support, du commerce ou de la direction.
 
-L'annexe A du [livre complet](/versions/) montre à quoi ressemblent ces documents écrits pour l'IA, de la note d'opportunité jusqu'à la spécification, avec leurs sources, leurs interdits et leurs numéros.
+L'annexe A de la [méthode complète](/versions/) montre à quoi ressemblent ces documents écrits pour l'IA, de la note d'opportunité jusqu'à la spécification, avec leurs sources, leurs interdits et leurs numéros.
 
 ---
 
-*Le livre complet est téléchargeable sur la page [Versions du livre](/versions/). Ses idées principales tiennent en [deux pages](/resume/).*
+*La méthode complète est téléchargeable sur la page [Versions de la méthode](/versions/). Ses idées principales tiennent en [deux pages](/resume/).*
 
 [^batch]: Batch : traitement automatique qui s'exécute d'un bloc sur un ensemble de données, lancé à heure fixe ou à la main.
 [^appels]: Tracer les appels : suivre quelle partie du programme en appelle une autre, pour comprendre comment il s'enchaîne.
