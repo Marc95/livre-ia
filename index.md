@@ -5,7 +5,7 @@ permalink: /
 description: "Une méthode décrite en public sur ce que l'IA change dans le développement logiciel, du développeur à la direction. Un épisode chaque semaine."
 ---
 
-# AI True North : outiller toute l'entreprise, de la production à la direction
+# AI True North : outiller toute l'entreprise, de la production aux dirigeants
 
 *Une méthode de Marc Messéant, décrite en public*
 

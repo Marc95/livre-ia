@@ -73,4 +73,4 @@ French, fluent English.
 
 ## Publication
 
-*AI True North: Equipping the Whole Company, from Production to Leadership*, 2026. [The method in two pages](/en/summary/) · [All versions](/en/versions/)
+*AI True North: Equipping the Whole Company, from Production to Leaders*, 2026. [The method in two pages](/en/summary/) · [All versions](/en/versions/)

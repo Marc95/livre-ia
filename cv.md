@@ -73,4 +73,4 @@ Français, anglais courant.
 
 ## Publication
 
-*AI True North : outiller toute l'entreprise, de la production à la direction*, 2026. [La méthode en deux pages](/resume/) · [Toutes les versions](/versions/)
+*AI True North : outiller toute l'entreprise, de la production aux dirigeants*, 2026. [La méthode en deux pages](/resume/) · [Toutes les versions](/versions/)
