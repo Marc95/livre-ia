@@ -4,9 +4,11 @@ fr:
   - { key: versions, url: "/versions/" }
   - { key: summary, url: "/resume/" }
   - { key: cv, url: "/cv/" }
+  - { key: subscribe, url: "/abonnement/" }
 en:
   - { key: home, url: "/en/" }
   - { key: episodes, url: "/en/episodes/" }
   - { key: versions, url: "/en/versions/" }
   - { key: summary, url: "/en/summary/" }
   - { key: cv, url: "/en/cv/" }
+  - { key: subscribe, url: "/en/subscribe/" }

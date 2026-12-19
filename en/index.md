@@ -23,6 +23,8 @@ The book is written in French. From version 0.3, every version of the full book 
   <li><strong><a href="/en/cv/">The author</a></strong><p>Forty years of AI, from expert systems to agents.</p></li>
 </ul>
 
+{% include subscribe.html %}
+
 ## Latest episode
 
 {% include episode-list.html limit=1 %}

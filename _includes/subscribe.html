@@ -1,0 +1,25 @@
+{%- comment -%}
+Fiche d'abonnement. Le formulaire est transmis par FormSubmit (https://formsubmit.co),
+qui envoie chaque inscription par email à l'adresse de site.subscribe_email.
+Après l'activation, remplacer cette adresse par l'alias fourni par FormSubmit.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.lang == "en" %}{% assign thanks = "/en/subscribe/thanks/" %}{% else %}{% assign thanks = "/abonnement/merci/" %}{% endif -%}
+<section class="subscribe" id="abonnement">
+  <h2>{{ t.subscribe_title }}</h2>
+  <p>{{ t.subscribe_intro }}</p>
+  <form action="https://formsubmit.co/{{ site.subscribe_email }}" method="POST">
+    <input type="hidden" name="_subject" value="{{ t.subscribe_subject }}">
+    <input type="hidden" name="_next" value="{{ site.url }}{{ thanks }}">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="langue" value="{{ page.lang }}">
+    <input type="hidden" name="page" value="{{ site.url }}{{ page.url }}">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fields">
+      <label>{{ t.subscribe_name }}<input type="text" name="nom" autocomplete="name"></label>
+      <label>{{ t.subscribe_email }}<input type="email" name="email" required autocomplete="email"></label>
+    </div>
+    <button type="submit" class="button">{{ t.subscribe_button }}</button>
+    <p class="kicker">{{ t.subscribe_privacy }}</p>
+  </form>
+</section>

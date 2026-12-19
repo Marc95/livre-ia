@@ -2,6 +2,8 @@ title: "L'IA travaille pour l'IA"
 author: "Marc Messéant"
 url: "https://ia.mmconsultants.fr"
 baseurl: ""
+# Adresse qui reçoit les inscriptions (fiche d'abonnement, via FormSubmit)
+subscribe_email: "mmconsultants@free.fr"
 lang: fr
 markdown: kramdown
 kramdown:
