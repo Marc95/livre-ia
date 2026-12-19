@@ -1,7 +1,7 @@
 {%- comment -%}
 Fiche d'abonnement. Le formulaire est transmis par FormSubmit (https://formsubmit.co),
-qui envoie chaque inscription par email à l'adresse de site.subscribe_email.
-Après l'activation, remplacer cette adresse par l'alias fourni par FormSubmit.
+qui envoie chaque inscription par email. site.subscribe_email contient l'alias
+fourni par FormSubmit, pour que l'adresse de réception n'apparaisse pas dans les pages.
 {%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- if page.lang == "en" %}{% assign thanks = "/en/subscribe/thanks/" %}{% else %}{% assign thanks = "/abonnement/merci/" %}{% endif -%}
