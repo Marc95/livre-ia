@@ -73,4 +73,4 @@ French, fluent English.
 
 ## Publication
 
-*AI Works for AI: Equipping the Whole Company, from Production to Leadership*, 2026. [The book in two pages](/en/summary/) · [All versions](/en/versions/)
+*AI Works for AI: Equipping the Whole Company, from Production to Leadership*, 2026. [The method in two pages](/en/summary/) · [All versions](/en/versions/)
