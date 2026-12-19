@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Le livre en deux pages"
+title: "La méthode en deux pages"
 lang: fr
 ref: resume
 permalink: /resume/
@@ -8,9 +8,9 @@ permalink: /resume/
 
 # L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction
 
-*Le livre en deux pages · Marc Messéant · décembre 2026*
+*La méthode en deux pages · Marc Messéant · décembre 2026*
 
-Ce résumé reprend les idées principales du livre. La version complète, avec les études citées, les exemples et les témoignages, se télécharge en PDF sur la page [Versions du livre](/versions/). Elle paraît aussi chapitre par chapitre dans les [épisodes de la semaine](/episodes/).
+Ce résumé reprend les idées principales de la méthode. La version complète, avec les études citées, les exemples et les témoignages, se télécharge en PDF sur la page [Versions de la méthode](/versions/). Elle paraît aussi chapitre par chapitre dans les [épisodes de la semaine](/episodes/).
 
 ## Le point de départ
 
@@ -50,4 +50,4 @@ J'y ajoute un garde-fou. Aller plus vite n'est pas un but en soi : je juge le ga
 
 ## Pour aller plus loin
 
-Le livre complet développe chacun de ces points avec les chiffres des études publiques et mes expériences, des systèmes experts des années 1990 aux agents IA d'aujourd'hui. Il existe en français et en anglais. [Télécharger la dernière version du livre](/versions/) · [À propos de l'auteur](/cv/)
+La méthode complète développe chacun de ces points avec les chiffres des études publiques et mes expériences, des systèmes experts des années 1990 aux agents IA d'aujourd'hui. Elle existe en français et en anglais. [Télécharger la dernière version de la méthode](/versions/) · [À propos de l'auteur](/cv/)
