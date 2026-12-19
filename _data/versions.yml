@@ -1,5 +1,24 @@
 # Versions de la description de la méthode, la plus récente en premier.
 # Pour ajouter une version : déposer le PDF dans /pdf/ et ajouter une entrée en tête de liste.
+- version: "0.4"
+  date: 2026-12-19
+  file: /pdf/AI-True-North-v0.4.pdf
+  pages: 47
+  lang: fr
+  file_en: /pdf/AI-True-North-v0.4-en.pdf
+  pages_en: 46
+  changes_fr:
+    - "La méthode prend le nom « AI True North : outiller toute l'entreprise, de la production aux dirigeants »."
+    - "L'introduction explique ce nom, tiré de la voile : l'IA comme Nord vrai, le dirigeant en skipper qui choisit la route, la production en barreur."
+    - "Elle explique aussi la progression « de la production aux dirigeants » : on commence là où l'IA a déjà prise."
+    - "On parle de « méthode » et non plus de « livre » ; le texte lui-même est « la description de la méthode »."
+    - "Deux coquilles corrigées."
+  changes_en:
+    - "The method is now called \"AI True North: Equipping the Whole Company, from Production to Leaders\"."
+    - "The introduction explains the name, taken from sailing: AI as true north, the leader as the skipper who chooses the route, production as the helmsman."
+    - "It also explains the progression \"from production to leaders\": start where AI already has a grip."
+    - "We now speak of a \"method\", not a \"book\"; the text itself is \"the description of the method\"."
+    - "Two typos fixed."
 - version: "0.3"
   date: 2026-12-18
   file: /pdf/IA-developpement-logiciel-v0.3.pdf
