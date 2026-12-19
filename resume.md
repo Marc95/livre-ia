@@ -6,7 +6,7 @@ ref: resume
 permalink: /resume/
 ---
 
-# L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction
+# AI True North : outiller toute l'entreprise, de la production à la direction
 
 *La méthode en deux pages · Marc Messéant · décembre 2026*
 

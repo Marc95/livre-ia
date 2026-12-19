@@ -6,7 +6,7 @@ ref: resume
 permalink: /en/summary/
 ---
 
-# AI Works for AI: Equipping the Whole Company, from Production to Leadership
+# AI True North: Equipping the Whole Company, from Production to Leadership
 
 *The method in two pages · Marc Messéant · December 2026*
 

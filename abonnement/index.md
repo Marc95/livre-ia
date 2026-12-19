@@ -2,7 +2,7 @@
 title: "S'abonner"
 ref: subscribe
 permalink: /abonnement/
-description: "Recevez un email à chaque nouvelle version de la description de la méthode « L'IA travaille pour l'IA »."
+description: "Recevez un email à chaque nouvelle version de la description de la méthode « AI True North »."
 ---
 
 # S'abonner

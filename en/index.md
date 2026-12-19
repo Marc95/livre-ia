@@ -5,7 +5,7 @@ permalink: /en/
 description: "A method described in public about what AI changes in software development, from the developer to senior management. One episode every week."
 ---
 
-# AI Works for AI: Equipping the Whole Company, from Production to Leadership
+# AI True North: Equipping the Whole Company, from Production to Leadership
 
 *A method by Marc Messéant, described in public*
 

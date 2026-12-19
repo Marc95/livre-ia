@@ -1,5 +1,5 @@
 fr:
-  site_title: "L'IA travaille pour l'IA"
+  site_title: "AI True North"
   site_subtitle: "outiller toute l'entreprise, de la production à la direction"
   home: "Accueil"
   episodes: "Épisodes"
@@ -22,10 +22,10 @@ fr:
   subscribe_name: "Nom (facultatif)"
   subscribe_email: "Adresse email"
   subscribe_button: "M'abonner"
-  subscribe_subject: "Nouvel abonné à la description de la méthode « L'IA travaille pour l'IA »"
+  subscribe_subject: "Nouvel abonné à la description de la méthode « AI True North »"
   subscribe_privacy: "Votre adresse sert uniquement à vous prévenir des évolutions de la méthode. Elle n'est ni partagée ni revendue. Pour vous désabonner, il suffit de répondre à l'un de ces emails."
 en:
-  site_title: "AI Works for AI"
+  site_title: "AI True North"
   site_subtitle: "equipping the whole company, from production to leadership"
   home: "Home"
   episodes: "Episodes"
@@ -48,5 +48,5 @@ en:
   subscribe_name: "Name (optional)"
   subscribe_email: "Email address"
   subscribe_button: "Subscribe"
-  subscribe_subject: "New subscriber to the description of the method “AI Works for AI”"
+  subscribe_subject: "New subscriber to the description of the method “AI True North”"
   subscribe_privacy: "Your address is used only to tell you about changes to the method. It is never shared or sold. To unsubscribe, simply reply to one of these emails."

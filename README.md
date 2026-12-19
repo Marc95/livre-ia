@@ -1,6 +1,6 @@
 # livre-ia
 
-Site de la méthode *L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction* (Marc Messéant), publié avec GitHub Pages sur https://ia.mmconsultants.fr.
+Site de la méthode *AI True North : outiller toute l'entreprise, de la production à la direction* (Marc Messéant), publié avec GitHub Pages sur https://ia.mmconsultants.fr.
 
 ## Ajouter un épisode
 
