@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Le livre en deux pages"
+title: "La méthode en deux pages"
 lang: fr
 ref: resume
 permalink: /resume/
@@ -8,9 +8,9 @@ permalink: /resume/
 
 # L'IA travaille pour l'IA : outiller toute l'entreprise, de la production à la direction
 
-*Le livre en deux pages · Marc Messéant · décembre 2026*
+*La méthode en deux pages · Marc Messéant · décembre 2026*
 
-Ce résumé reprend les idées principales du livre. La version complète, avec les études citées, les exemples et les témoignages, se télécharge en PDF sur la page [Versions du livre](/versions/). Elle paraît aussi chapitre par chapitre dans les [épisodes de la semaine](/episodes/).
+Ce résumé reprend les idées principales de la méthode. La version complète, avec les études citées, les exemples et les témoignages, se télécharge en PDF sur la page [Versions de la description de la méthode](/versions/). Elle paraît aussi chapitre par chapitre dans les [épisodes de la semaine](/episodes/).
 
 ## Le point de départ
 
@@ -30,22 +30,24 @@ J'y ajoute un garde-fou. Aller plus vite n'est pas un but en soi : je juge le ga
 
 **1. Améliorer le travail de chacun.** L'IA excelle sur le code standard et progresse sur le code expert. Sa vraie limite est le code disparate, aux liaisons tentaculaires, dont on ne sait pas donner le contour. Les tests sont l'usage le plus rentable : chez un client, des tests d'API générés entité par entité ont révélé des failles de contrôle de rôle que personne n'aurait trouvées à la main. Encore faut-il les fabriquer à partir de la documentation, car un test tiré du code fige ses bugs. Cette documentation s'écrit pour l'IA et contient aussi les améliorations prévues, les risques et les interdits.
 
-**2. Les agents.** Ils prennent en charge le travail que personne ne faisait : mises à jour de dépendances, migrations, nettoyage. Un protocole qualité ne devient obligatoire qu'une fois inscrit dans les outils. Le niveau de validation humaine peut varier selon le risque de chaque modification, et un assistant IA peut proposer ce niveau. La documentation se régénère à chaque modification et se décline selon le lecteur. Chaque copier-coller fait par un humain signale un maillon pas encore outillé.
+**2. Les agents IA.** Ils prennent en charge le travail que personne ne faisait : mises à jour de dépendances, migrations, nettoyage. Un protocole qualité ne devient obligatoire qu'une fois inscrit dans les outils. Le niveau de validation humaine peut varier selon le risque de chaque modification, et un assistant IA peut proposer ce niveau. La documentation se régénère à chaque modification et se décline selon le lecteur. Chaque copier-coller fait par un humain signale un maillon pas encore outillé.
 
 **3. Mutualiser les connaissances.** Les consignes partagées dans le dépôt (AGENTS.md, CLAUDE.md) et une mémoire de projet commune aux humains et aux machines font de l'IA un outil d'entreprise. Ce corpus a besoin d'un propriétaire, faute de quoi il se contredit. Il faut aussi protéger la transmission entre seniors et juniors, que l'IA tend à court-circuiter.
 
-**4. Sortir du développement.** Le commerce, le marketing, le support et la direction travaillent à partir de ce que fait le produit. Une documentation juste devient leur matière première : pour mesurer l'impact d'une demande métier, chiffrer avec un second avis, répondre aux appels d'offres ou répondre aux clients sans déranger un développeur.
+**4. Sortir du développement.** Le commerce, le marketing, le support et la direction travaillent à partir de ce que fait le produit. Une documentation juste devient leur matière première : pour mesurer l'impact d'une demande métier, chiffrer avec un second avis, répondre aux appels d'offres ou répondre aux clients sans déranger un développeur. Les documents que les commerciaux et le marketing écrivent pour des humains en sont tirés : seule la documentation pour l'IA est tenue à jour.
 
 **5. Les risques nés des décisions.** Pour chaque risque, je cherche la décision qui l'aggrave et celle qui le réduit. Juger un correctif à la vitesse de la tâche peut déclencher une cascade de versions mineures. Mesurer le volume de code fait grossir la dette (+81 % de blocs dupliqués selon GitClear). Le code généré n'est pas sûr par défaut, et mesurer les personnes au volume produit érode leur savoir-faire. Les standards ouverts limitent la dépendance à un fournisseur.
 
-**6. Gouvernance et cadre légal.** La direction décide une fois pour toutes ce qui peut partir chez un fournisseur. Une politique d'usage d'une page suffit, et les assistants IA peuvent la lire eux aussi. Tout agent laisse une trace, dit comment revenir en arrière, reste dans un périmètre et un budget, et peut être arrêté à tout moment.
+**6. Gouvernance et cadre légal.** La direction décide une fois pour toutes ce qui peut partir chez un fournisseur. Une politique d'usage d'une page suffit, et les assistants IA peuvent la lire eux aussi. Tout agent IA laisse une trace, dit comment revenir en arrière, reste dans un périmètre et un budget, et peut être arrêté à tout moment.
 
 **7. Les équipes et les métiers.** Le développeur se déplace vers la spécification et la revue. Les juniors qui demandent des explications à l'IA, plutôt que des réponses, gardent leur niveau : c'est ce qu'il faut leur apprendre. L'adoption suppose un droit à l'erreur explicite.
 
 **8. Introduire l'IA dans une structure existante.** Une entreprise installée avance moins vite qu'une start-up parce qu'il faut convaincre. Je commence par les corvées, je m'appuie sur des volontaires et je confie aux experts maison l'écriture des règles pour l'IA. Comme les tableurs autrefois, l'IA fait de chacun un développeur, sans versions ni tests. Interdire serait une erreur ; mieux vaut fournir le cadre qui manque.
 
-**9. Mesurer et démarrer.** Je mesure de bout en bout, de la demande à la mise en production, incidents compris. La feuille de route va de l'usage individuel encadré aux agents de qualité, puis à l'ouverture aux métiers. Un business case honnête parle de capacité et de délai, jamais de postes économisés.
+**9. Mesurer et démarrer.** Je mesure de bout en bout, de la demande à la mise en production, incidents compris. La feuille de route va de l'usage individuel encadré aux agents IA de qualité, puis à l'ouverture aux métiers. Un business case honnête parle de capacité et de délai, jamais de postes économisés.
+
+**Annexe A. De l'idée au code.** Un cas imaginaire suit une idée de service en service, chez un éditeur de logiciel pour poseurs de vérandas : direction produits, comité, juridique, marketing, commercial, développement, support. Chaque service reçoit les documents écrits par l'IA des autres et écrit à son tour pour l'IA du suivant. Les humains apportent l'idée, décident et valident ; règles et interdits numérotés suivent le projet jusqu'aux tests et aux réponses du support.
 
 ## Pour aller plus loin
 
-Le livre complet développe chacun de ces points avec les chiffres des études publiques et mes expériences, des systèmes experts des années 1990 aux agents d'aujourd'hui. [Télécharger la dernière version du livre](/versions/) · [À propos de l'auteur](/cv/)
+La description complète de la méthode développe chacun de ces points avec les chiffres des études publiques et mes expériences, des systèmes experts des années 1990 aux agents IA d'aujourd'hui. Elle existe en français et en anglais. [Télécharger la dernière version de la description de la méthode](/versions/) · [À propos de l'auteur](/cv/)
