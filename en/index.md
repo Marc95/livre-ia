@@ -23,6 +23,8 @@ The description of the method is written in French. From version 0.3, every vers
   <li><strong><a href="/en/cv/">The author</a></strong><p>Forty years of AI, from expert systems to agents.</p></li>
 </ul>
 
+{% include subscribe.html %}
+
 ## Latest episode
 
 {% include episode-list.html limit=1 %}

@@ -21,6 +21,8 @@ J'en écris la description en public. Chaque mardi, un épisode tiré de la desc
   <li><strong><a href="/cv/">L'auteur</a></strong><p>Quarante ans d'IA, des systèmes experts aux agents.</p></li>
 </ul>
 
+{% include subscribe.html %}
+
 ## Dernier épisode
 
 {% include episode-list.html limit=1 %}
