@@ -6,7 +6,7 @@ ref: resume
 permalink: /en/summary/
 ---
 
-# AI Works for AI: Equipping the Whole Company, from Production to Leadership
+# AI True North: Equipping the Whole Company, from Production to Leaders
 
 *The method in two pages · Marc Messéant · December 2026*
 
@@ -23,6 +23,10 @@ The real gain remains hard to measure. In 2025, METR observed experienced develo
 In an organisation that has really taken AI on board, teams bring the ideas and management sets the course, while production and verification work moves from machine to machine. I write documentation first for the AI assistants that other employees will query, and tests start from a specification that an AI can read.
 
 In such a chain, a single link left without AI is enough to clog everything. Downstream, that person receives more code, releases and documents than they can review. Upstream, they produce material that no AI can pick up. The person is not to blame: what is missing is their tooling. AI must therefore reach every link in the chain, and not only the developers.
+
+The title, AI True North, comes from sailing. True north, geographic north, is not the magnetic north shown by the compass: navigators correct the difference to know where they really are. At sea, the shortest route is not always the best one; depending on the wind and the currents, you tack. Here, AI plays the part of true north: everyone positions themselves in relation to it, without everyone heading towards it. The leader plays the skipper: it is the leader who chooses the route, and the most direct one, handing everything to AI as fast as possible, is not necessarily the one that best reaches the goal. Production is the helmsman: it holds the helm day to day and keeps the course the skipper has set.
+
+The subtitle, “from production to leaders”, also describes a progression. Production is the easiest part to equip today: it works on concrete, measurable things, and AI plugs into the many tools it already has. Leaders deal with scattered information, trade-offs and decisions that are rarely written down; before equipping them, what is implicit has to be made explicit. So I start where AI already has a grip, and work up towards those who set the course.
 
 I add one safeguard. Going faster is not a goal in itself: I judge the gain over the whole cycle, from the request to operations.
 

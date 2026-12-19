@@ -2,7 +2,7 @@
 title: "Subscribe"
 ref: subscribe
 permalink: /en/subscribe/
-description: "Get an email with each new version of the description of the method “AI Works for AI”."
+description: "Get an email with each new version of the description of the method “AI True North”."
 ---
 
 # Subscribe
