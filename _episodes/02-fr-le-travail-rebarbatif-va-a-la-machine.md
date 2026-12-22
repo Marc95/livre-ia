@@ -5,7 +5,7 @@ lang: fr
 date: 2026-12-22
 title: "Le travail rébarbatif va à la machine"
 description: "Écrire du code, le tester, le documenter : où le gain de l'IA est réel, où il ne l'est pas, et pourquoi la documentation doit s'écrire d'abord pour l'IA."
-source: "« Améliorer le travail de chacun », chapitre 1 de la description de la méthode (version 0.3)"
+source: "« Améliorer le travail de chacun », chapitre 1 de la description de la méthode (version 0.4)"
 permalink: /episodes/02-le-travail-rebarbatif-va-a-la-machine/
 ---
 
