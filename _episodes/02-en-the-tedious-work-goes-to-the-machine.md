@@ -5,7 +5,7 @@ lang: en
 date: 2026-12-22
 title: "The tedious work goes to the machine"
 description: "Writing code, testing it, documenting it: where the gain from AI is real, where it is not, and why documentation should be written for AI first."
-source: "\"Improving everyone's work\", chapter 1 of the description of the method (version 0.3)"
+source: "\"Improving everyone's work\", chapter 1 of the description of the method (version 0.4)"
 permalink: /en/episodes/02-the-tedious-work-goes-to-the-machine/
 ---
 
