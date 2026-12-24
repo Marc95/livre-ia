@@ -93,3 +93,5 @@ main.wrap { padding: 2.5rem 1.25rem 3rem; }
 .subscribe button { border: 0; cursor: pointer; }
 .subscribe .kicker { margin-top: 0.8rem; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.prose .aside { background: var(--soft); border-left: 3px solid var(--accent); padding: 0.9rem 1.2rem; margin: 0 0 1.6rem; border-radius: 4px; }
+.prose .aside p:last-child { margin-bottom: 0; }
