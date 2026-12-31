@@ -9,6 +9,7 @@ Créer deux fichiers dans `_episodes/`, un par langue, sur le modèle de `01-fr-
 - `number` : numéro de l'épisode, identique dans les deux langues
 - `ref` : identifiant commun aux deux langues (`ep02`, `ep03`...), qui relie les versions FR et EN
 - `date`, `title`, `description`, `source`, `permalink` (`/episodes/...` en français, `/en/episodes/...` en anglais)
+- `question` (facultatif) : question posée en fin d'épisode, proposée par l'IA. Un formulaire permet d'y répondre ; les réponses arrivent par email (FormSubmit, même alias que l'abonnement) et ne sont pas publiées.
 
 ## Ajouter une version du PDF
 

@@ -6,6 +6,7 @@ date: 2027-01-05
 title: "From the individual prompt to the shared file"
 description: "AI becomes a company tool when instructions, rules and project memory are shared and maintained like code. Provided it does not break the passing of knowledge between people."
 source: "\"Pooling knowledge\", chapter 3 of the description of the method (version 0.4)"
+question: "Where you work, who keeps your AI assistants' instructions up to date?"
 permalink: /en/episodes/04-from-individual-prompt-to-shared-file/
 ---
 

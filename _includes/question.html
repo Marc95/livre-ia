@@ -1,0 +1,28 @@
+{%- comment -%}
+Question posée en fin d'épisode (champ « question » de l'épisode), proposée par l'IA.
+Les réponses sont transmises par FormSubmit à la même adresse que l'abonnement
+(site.subscribe_email, alias FormSubmit) ; elles ne sont pas affichées sur le site.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.lang == "en" %}{% assign thanks = "/en/episodes/thanks/" %}{% else %}{% assign thanks = "/episodes/merci/" %}{% endif -%}
+<section class="subscribe question" id="question">
+  <h2>{{ t.question_title }}</h2>
+  <p class="kicker">{{ t.question_by_ai }}</p>
+  <p><strong>{{ page.question }}</strong></p>
+  <form action="https://formsubmit.co/{{ site.subscribe_email }}" method="POST">
+    <input type="hidden" name="_subject" value="{{ t.question_subject }} {{ page.number }}">
+    <input type="hidden" name="_next" value="{{ site.url }}{{ thanks }}">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="langue" value="{{ page.lang }}">
+    <input type="hidden" name="page" value="{{ site.url }}{{ page.url }}">
+    <input type="hidden" name="question" value="{{ page.question | escape }}">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="answer">{{ t.question_answer }}<textarea name="reponse" rows="5" required></textarea></label>
+    <div class="fields">
+      <label>{{ t.subscribe_name }}<input type="text" name="nom" autocomplete="name"></label>
+      <label>{{ t.question_email }}<input type="email" name="email" autocomplete="email"></label>
+    </div>
+    <button type="submit" class="button">{{ t.question_button }}</button>
+    <p class="kicker">{{ t.question_privacy }}</p>
+  </form>
+</section>

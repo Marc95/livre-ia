@@ -6,6 +6,7 @@ date: 2027-01-05
 title: "Du prompt individuel au fichier partagé"
 description: "L'IA devient un outil d'entreprise quand les consignes, les règles et la mémoire du projet sont partagées et entretenues comme le code. À condition de ne pas casser la transmission entre personnes."
 source: "« Mutualiser les connaissances », chapitre 3 de la description de la méthode (version 0.4)"
+question: "Chez vous, qui tient à jour les consignes de vos assistants IA ?"
 permalink: /episodes/04-du-prompt-individuel-au-fichier-partage/
 ---
 
