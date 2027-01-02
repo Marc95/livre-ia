@@ -50,7 +50,11 @@ I add one safeguard. Going faster is not a goal in itself: I judge the gain over
 
 **9. Measuring and getting started.** I measure end to end, from request to production, incidents included. The roadmap goes from supervised individual use to AI agents for quality, then to opening up to other business functions. An honest business case talks about capacity and lead time, never about jobs saved.
 
+**10. The problem of sources.** An AI cites its sources with assurance, but has often read only snippets of them. In a report on salmon farming, it cited 36 sources having opened a single page, and three errors appeared when the originals were opened. Several articles can share a single origin, and what is free is often published to persuade. In after-sales support, ten tickets that copy the same answer make only one source. The AI assistant must therefore weigh its sources, trace them back to their origin and say what it has read.
+
 **Appendix A. From idea to code.** An imaginary case follows an idea department by department at a software publisher for conservatory installers: product management, committee, legal, marketing, sales, development, support. Each department receives documents written by the others' AI and writes in turn for the next one's AI. Humans bring the idea, decide and validate; numbered rules and prohibitions follow the project all the way to the tests and support answers.
+
+**Appendix B. Choosing sources.** An AI's review of the sources of its own [report on salmon farming](/rapports/elevage-saumon/) (in French).
 
 ## Going further
 
