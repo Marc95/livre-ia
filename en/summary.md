@@ -54,7 +54,7 @@ I add one safeguard. Going faster is not a goal in itself: I judge the gain over
 
 **Appendix A. From idea to code.** An imaginary case follows an idea department by department at a software publisher for conservatory installers: product management, committee, legal, marketing, sales, development, support. Each department receives documents written by the others' AI and writes in turn for the next one's AI. Humans bring the idea, decide and validate; numbered rules and prohibitions follow the project all the way to the tests and support answers.
 
-**Appendix B. Choosing sources.** An AI's review of the sources of its own [report on salmon farming](/rapports/elevage-saumon/) (in French).
+**Appendix B. Choosing sources.** An AI's review of the sources of its own [report on salmon farming](/en/reports/salmon-farming/).
 
 ## Going further
 

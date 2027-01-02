@@ -3,12 +3,13 @@ layout: page
 title: "L'élevage du saumon dans le monde"
 description: "Un rapport écrit par une IA, puis corrigé après vérification de ses sources. Il sert d'exemple dans la méthode AI True North."
 lang: fr
+ref: rapport-saumon
 permalink: /rapports/elevage-saumon/
 ---
 
 # L'élevage du saumon dans le monde
 
-> Ce rapport a été rédigé par Claude, un assistant IA, à ma demande, puis corrigé après l'ouverture de ses sources. Je le publie pour l'exemple qu'il donne : la façon dont l'IA a choisi ses sources, et ce que leur vérification a changé, est analysée dans le chapitre 10 et l'annexe B de la [description de la méthode](/versions/). Le sujet lui-même n'est pas le mien, et je n'en garantis pas le contenu. *Marc Messéant*
+> Ce rapport a été rédigé par Claude, un assistant IA, à ma demande, puis corrigé après l'ouverture de ses sources. Je le publie pour l'exemple qu'il donne : la façon dont l'IA a choisi ses sources, et ce que leur vérification a changé, est analysée dans le chapitre 10 et l'annexe B de la [description de la méthode](/versions/). Le sujet lui-même n'est pas le mien, et je n'en garantis pas le contenu. Une [traduction anglaise](/en/reports/salmon-farming/) est disponible. *Marc Messéant*
 
 *Production, farine de poisson, maladies, impacts écologiques et humains. Version corrigée du 2 janvier 2027.*
 
