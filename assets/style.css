@@ -95,3 +95,6 @@ main.wrap { padding: 2.5rem 1.25rem 3rem; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .prose .aside { background: var(--soft); border-left: 3px solid var(--accent); padding: 0.9rem 1.2rem; margin: 0 0 1.6rem; border-radius: 4px; }
 .prose .aside p:last-child { margin-bottom: 0; }
+.question .answer { display: flex; flex-direction: column; gap: 0.3rem; margin: 0.8rem 0 0; }
+.question textarea { font: inherit; font-size: 1rem; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0.45rem 0.6rem; resize: vertical; }
+.question textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }

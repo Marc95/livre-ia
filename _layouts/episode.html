@@ -9,6 +9,7 @@ layout: default
   {% if page.source %}<p class="meta">{{ t.chapter }} {{ page.source }}</p>{% endif %}
 {{ content }}
 </article>
+{% if page.question %}{% include question.html %}{% endif %}
 {% include subscribe.html %}
 <nav class="pager">
   {%- for e in eps -%}
