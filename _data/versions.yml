@@ -1,5 +1,18 @@
 # Versions de la description de la méthode, la plus récente en premier.
 # Pour ajouter une version : déposer le PDF dans /pdf/ et ajouter une entrée en tête de liste.
+- version: "0.6"
+  date: 2027-01-02
+  file: /pdf/AI-True-North-v0.6.pdf
+  pages: 60
+  lang: fr
+  file_en: /pdf/AI-True-North-v0.6-en.pdf
+  pages_en: 58
+  changes_fr:
+    - "Nouveau chapitre 10, « Le problème des sources » : ce que l'IA fait de ses sources (extraits pris pour des lectures, plusieurs articles pour une seule origine, accès limité à ce qui est gratuit), un exemple pour le SAV et des règles à donner à l'assistant IA."
+    - "Nouvelle annexe B : le bilan qu'une IA a fait des sources de son propre rapport sur l'élevage du saumon. Le rapport est publié à part sur le site."
+  changes_en:
+    - "New chapter 10, \"The problem of sources\": what AI does with its sources (snippets taken for readings, several articles with a single origin, access limited to what is free), an example for after-sales support and rules to give the AI assistant."
+    - "New Appendix B: an AI's review of the sources of its own report on salmon farming. The report is published separately on the website (in French)."
 - version: "0.5"
   date: 2027-01-02
   file: /pdf/AI-True-North-v0.5.pdf

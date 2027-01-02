@@ -50,7 +50,11 @@ J'y ajoute un garde-fou. Aller plus vite n'est pas un but en soi : je juge le ga
 
 **9. Mesurer et démarrer.** Je mesure de bout en bout, de la demande à la mise en production, incidents compris. La feuille de route va de l'usage individuel encadré aux agents IA de qualité, puis à l'ouverture aux métiers. Un business case honnête parle de capacité et de délai, jamais de postes économisés.
 
+**10. Le problème des sources.** Une IA cite ses sources avec assurance, mais n'en a souvent lu que des extraits. Dans un rapport sur l'élevage du saumon, elle citait 36 sources pour une seule page ouverte, et trois erreurs sont apparues à l'ouverture des originaux. Plusieurs articles peuvent n'avoir qu'une seule origine, et ce qui est gratuit est souvent publié pour convaincre. Au SAV, dix tickets qui recopient la même réponse ne font qu'une source. L'assistant IA doit donc peser ses sources, remonter à leur origine et dire ce qu'il a lu.
+
 **Annexe A. De l'idée au code.** Un cas imaginaire suit une idée de service en service, chez un éditeur de logiciel pour poseurs de vérandas : direction produits, comité, juridique, marketing, commercial, développement, support. Chaque service reçoit les documents écrits par l'IA des autres et écrit à son tour pour l'IA du suivant. Les humains apportent l'idée, décident et valident ; règles et interdits numérotés suivent le projet jusqu'aux tests et aux réponses du support.
+
+**Annexe B. Le choix des sources.** Le bilan qu'une IA a fait des sources de son propre [rapport sur l'élevage du saumon](/rapports/elevage-saumon/).
 
 ## Pour aller plus loin
 
