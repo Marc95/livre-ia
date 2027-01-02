@@ -3,6 +3,7 @@ fr:
   - { key: episodes, url: "/episodes/" }
   - { key: versions, url: "/versions/" }
   - { key: summary, url: "/resume/" }
+  - { key: annexes, url: "/annexes/" }
   - { key: cv, url: "/cv/" }
   - { key: subscribe, url: "/abonnement/" }
 en:
@@ -10,5 +11,6 @@ en:
   - { key: episodes, url: "/en/episodes/" }
   - { key: versions, url: "/en/versions/" }
   - { key: summary, url: "/en/summary/" }
+  - { key: annexes, url: "/en/appendices/" }
   - { key: cv, url: "/en/cv/" }
   - { key: subscribe, url: "/en/subscribe/" }
