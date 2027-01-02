@@ -1,5 +1,20 @@
 # Versions de la description de la méthode, la plus récente en premier.
 # Pour ajouter une version : déposer le PDF dans /pdf/ et ajouter une entrée en tête de liste.
+- version: "0.5"
+  date: 2027-01-02
+  file: /pdf/AI-True-North-v0.5.pdf
+  pages: 50
+  lang: fr
+  file_en: /pdf/AI-True-North-v0.5-en.pdf
+  pages_en: 48
+  changes_fr:
+    - "Chapitre 3 : nouvelle partie « Certifier la documentation ». L'IA s'accommode des contradictions entre documents sans les signaler ; un agent IA dédié les repère, comme les relecteurs d'une maison d'édition, et le propriétaire de la règle tranche."
+    - "Dans cette partie, un exemple tiré du support : la solution notée dans un ticket vaut pour certaines versions du logiciel seulement, et peut redevenir utile quand le problème revient."
+    - "Chapitre 1 : un exemple vécu, celui d'un assistant IA qui construisait la documentation technique à partir des tickets du support, et les consignes à donner aux agents IA qui rédigent ou lisent la documentation."
+  changes_en:
+    - "Chapter 3: new section \"Certifying the documentation\". AI copes with contradictions between documents without flagging them; a dedicated AI agent spots them, like the readers in a publishing house, and the owner of the rule decides."
+    - "In that section, an example from support: the solution recorded in a ticket only holds for some versions of the software, and can become useful again when the problem comes back."
+    - "Chapter 1: a real case, an AI assistant that built the technical documentation from support tickets, and the instructions to give the AI agents that write or read documentation."
 - version: "0.4"
   date: 2026-12-19
   file: /pdf/AI-True-North-v0.4.pdf
