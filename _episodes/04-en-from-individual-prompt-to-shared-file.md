@@ -5,7 +5,7 @@ lang: en
 date: 2027-01-05
 title: "From the individual prompt to the shared file"
 description: "AI becomes a company tool when instructions, rules and project memory are shared and maintained like code. Provided it does not break the passing of knowledge between people."
-source: "\"Pooling knowledge\", chapter 3 of the description of the method (version 0.4)"
+source: "\"Pooling knowledge\", chapter 3 of the description of the method (version 0.5)"
 question: "Where you work, who keeps your AI assistants' instructions up to date?"
 permalink: /en/episodes/04-from-individual-prompt-to-shared-file/
 ---
@@ -31,6 +31,8 @@ Beyond rules, a project builds up decisions, context and known pitfalls: why a g
 Development rules, conventions, the reference architecture, the various pieces of documentation and the change log form a living body of material. Release notes can be generated from commits[^commit] and pull requests[^pr]. That requires clean commit messages and pull requests, which makes automatic generation a lever for discipline as much as a time saver.
 
 But a shared body of rules without an owner decays quickly. Rules contradict each other, obsolete instructions stay in place, and AI scrupulously applies rules that nobody defends any more. So an owner must be named and a regular review planned, as for any other company asset.
+
+Part of this review can be entrusted to an AI agent whose only job it is. AI copes with contradictions between documents without flagging them: this AI agent spots them, like the readers in a publishing house, and the owner of the rule decides.
 
 ## Do not break the passing of knowledge between people
 

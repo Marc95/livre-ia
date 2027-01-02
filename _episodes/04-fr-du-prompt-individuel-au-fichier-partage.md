@@ -5,7 +5,7 @@ lang: fr
 date: 2027-01-05
 title: "Du prompt individuel au fichier partagé"
 description: "L'IA devient un outil d'entreprise quand les consignes, les règles et la mémoire du projet sont partagées et entretenues comme le code. À condition de ne pas casser la transmission entre personnes."
-source: "« Mutualiser les connaissances », chapitre 3 de la description de la méthode (version 0.4)"
+source: "« Mutualiser les connaissances », chapitre 3 de la description de la méthode (version 0.5)"
 question: "Chez vous, qui tient à jour les consignes de vos assistants IA ?"
 permalink: /episodes/04-du-prompt-individuel-au-fichier-partage/
 ---
@@ -31,6 +31,8 @@ Au-delà des règles, un projet accumule des décisions, du contexte et des piè
 Les règles de développement, les conventions, l'architecture de référence, les documentations diverses et le journal des modifications (change log) forment un corpus vivant. Les notes de version peuvent être générées à partir des commits[^commit] et des pull requests[^pr]. Cela suppose des messages de commit et des pull requests propres, ce qui fait de la génération automatique un levier de discipline autant qu'un gain de temps.
 
 Mais un corpus partagé sans propriétaire se dégrade vite. Les règles se contredisent, les consignes obsolètes restent en place, et l'IA applique scrupuleusement des règles que plus personne ne défend. Il faut donc nommer un propriétaire et prévoir une revue régulière, comme pour n'importe quel actif de l'entreprise.
+
+Cette revue peut être confiée en partie à un agent IA dont c'est le seul travail. L'IA s'accommode des contradictions entre documents sans les signaler : cet agent IA les repère, comme les relecteurs d'une maison d'édition, et c'est le propriétaire de la règle qui tranche.
 
 ## Ne pas casser la transmission entre personnes
 
